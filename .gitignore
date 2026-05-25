@@ -1,0 +1,6 @@
+.env
+virenv/
+__pycache__/
+*.py[cod]
+research_output.txt
+.DS_Store
