@@ -1,6 +1,6 @@
 # Python AI Agent
 
-This is my first AI project: a beginner-friendly command-line research assistant built in Python. The agent takes a research question from the terminal, uses an LLM through LangChain, can call external tools like DuckDuckGo Search and Wikipedia, and formats the final answer into a structured response.
+AI project: a beginner-friendly command-line research assistant built in Python. The agent takes a research question from the terminal, uses an LLM through LangChain, can call external tools like DuckDuckGo Search and Wikipedia, and formats the final answer into a structured response.
 
 ## Features
 
